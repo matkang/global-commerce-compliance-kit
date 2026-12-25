@@ -1,0 +1,7 @@
+Sample License
+
+The sample dataset and example code in this repository may be used free of charge for evaluation, learning and development, including commercial projects.
+
+Do not republish this sample as part of a competing dataset or data product.
+
+The complete Global Commerce & Fintech Compliance Data Kit 2026 is sold separately under its own commercial license: https://vortex4844.gumroad.com

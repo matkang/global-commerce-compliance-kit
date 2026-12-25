@@ -1,0 +1,132 @@
+[
+ {
+  "province_code": "AB",
+  "province_name": "Alberta",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "GST",
+  "combined_rate": 5,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "BC",
+  "province_name": "British Columbia",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 7,
+  "provincial_tax_name": "PST",
+  "tax_type": "GST+PST",
+  "combined_rate": 12,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "MB",
+  "province_name": "Manitoba",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 7,
+  "provincial_tax_name": "RST",
+  "tax_type": "GST+RST",
+  "combined_rate": 12,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "NB",
+  "province_name": "New Brunswick",
+  "federal_gst_hst_rate": 15,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "HST",
+  "combined_rate": 15,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "NL",
+  "province_name": "Newfoundland and Labrador",
+  "federal_gst_hst_rate": 15,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "HST",
+  "combined_rate": 15,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "NS",
+  "province_name": "Nova Scotia",
+  "federal_gst_hst_rate": 14,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "HST",
+  "combined_rate": 14,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "NT",
+  "province_name": "Northwest Territories",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "GST",
+  "combined_rate": 5,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "NU",
+  "province_name": "Nunavut",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "GST",
+  "combined_rate": 5,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "ON",
+  "province_name": "Ontario",
+  "federal_gst_hst_rate": 13,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "HST",
+  "combined_rate": 13,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "PE",
+  "province_name": "Prince Edward Island",
+  "federal_gst_hst_rate": 15,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "HST",
+  "combined_rate": 15,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "QC",
+  "province_name": "Quebec",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 9.975,
+  "provincial_tax_name": "QST",
+  "tax_type": "GST+QST",
+  "combined_rate": 14.975,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "SK",
+  "province_name": "Saskatchewan",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 6,
+  "provincial_tax_name": "PST",
+  "tax_type": "GST+PST",
+  "combined_rate": 11,
+  "rates_as_of": "2025-04-01"
+ },
+ {
+  "province_code": "YT",
+  "province_name": "Yukon",
+  "federal_gst_hst_rate": 5,
+  "provincial_rate": 0,
+  "provincial_tax_name": "",
+  "tax_type": "GST",
+  "combined_rate": 5,
+  "rates_as_of": "2025-04-01"
+ }
+]

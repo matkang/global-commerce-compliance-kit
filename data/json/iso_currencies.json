@@ -1,0 +1,66 @@
+[
+ {
+  "currency_code": "AUD",
+  "numeric_code": "036",
+  "currency_name": "Australian dollar",
+  "symbol": "A$",
+  "minor_units": 2,
+  "countries": "Australia|Christmas Island (CX)|Cocos (Keeling) Islands (CC)|Heard Island and McDonald Islands (HM)|Kiribati (KI)|Nauru (NR)|Norfolk Island (NF)|Tuvalu (TV)"
+ },
+ {
+  "currency_code": "CAD",
+  "numeric_code": "124",
+  "currency_name": "Canadian dollar",
+  "symbol": "C$",
+  "minor_units": 2,
+  "countries": "Canada"
+ },
+ {
+  "currency_code": "EUR",
+  "numeric_code": "978",
+  "currency_name": "Euro",
+  "symbol": "€",
+  "minor_units": 2,
+  "countries": "Eurozone|Andorra (AD)|Kosovo (XK)|Monaco (MC)|Montenegro (ME)|San Marino (SM) Vatican City (VA)"
+ },
+ {
+  "currency_code": "GBP",
+  "numeric_code": "826",
+  "currency_name": "Pound sterling",
+  "symbol": "£",
+  "minor_units": 2,
+  "countries": "United Kingdom|Isle of Man (IM|see Manx pound)|Jersey (JE|see Jersey pound)|Guernsey (GG|see Guernsey pound)|Tristan da Cunha (SH-TA)"
+ },
+ {
+  "currency_code": "JPY",
+  "numeric_code": "392",
+  "currency_name": "Japanese yen",
+  "symbol": "¥",
+  "minor_units": 0,
+  "countries": "Japan"
+ },
+ {
+  "currency_code": "KRW",
+  "numeric_code": "410",
+  "currency_name": "South Korean won",
+  "symbol": "₩",
+  "minor_units": 0,
+  "countries": "South Korea"
+ },
+ {
+  "currency_code": "SGD",
+  "numeric_code": "702",
+  "currency_name": "Singapore dollar",
+  "symbol": "S$",
+  "minor_units": 2,
+  "countries": "Singapore"
+ },
+ {
+  "currency_code": "USD",
+  "numeric_code": "840",
+  "currency_name": "United States dollar",
+  "symbol": "$",
+  "minor_units": 2,
+  "countries": "United States|American Samoa (AS)|British Indian Ocean Territory (IO) (also uses GBP)|British Virgin Islands (VG)|Bonaire|Sint Eustatius and Saba (BQ - Caribbean Netherlands)|Ecuador (EC)|El Salvador (SV)|Guam (GU)|Marshall Islands (MH)|Federated States of Micronesia (FM)|Northern Mariana Islands (MP)|Palau (PW)|Panama (PA) (as well as Panamanian Balboa)|Puerto Rico (PR)|Timor-Leste (TL)|Turks and Caicos Islands (TC)|U.S. Virgin Islands (VI)|United States Minor Outlying Islands (UM)"
+ }
+]

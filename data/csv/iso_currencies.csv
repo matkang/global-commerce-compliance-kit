@@ -1,0 +1,9 @@
+﻿currency_code,numeric_code,currency_name,symbol,minor_units,countries
+AUD,036,Australian dollar,A$,2,Australia|Christmas Island (CX)|Cocos (Keeling) Islands (CC)|Heard Island and McDonald Islands (HM)|Kiribati (KI)|Nauru (NR)|Norfolk Island (NF)|Tuvalu (TV)
+CAD,124,Canadian dollar,C$,2,Canada
+EUR,978,Euro,€,2,Eurozone|Andorra (AD)|Kosovo (XK)|Monaco (MC)|Montenegro (ME)|San Marino (SM) Vatican City (VA)
+GBP,826,Pound sterling,£,2,United Kingdom|Isle of Man (IM|see Manx pound)|Jersey (JE|see Jersey pound)|Guernsey (GG|see Guernsey pound)|Tristan da Cunha (SH-TA)
+JPY,392,Japanese yen,¥,0,Japan
+KRW,410,South Korean won,₩,0,South Korea
+SGD,702,Singapore dollar,S$,2,Singapore
+USD,840,United States dollar,$,2,United States|American Samoa (AS)|British Indian Ocean Territory (IO) (also uses GBP)|British Virgin Islands (VG)|Bonaire|Sint Eustatius and Saba (BQ - Caribbean Netherlands)|Ecuador (EC)|El Salvador (SV)|Guam (GU)|Marshall Islands (MH)|Federated States of Micronesia (FM)|Northern Mariana Islands (MP)|Palau (PW)|Panama (PA) (as well as Panamanian Balboa)|Puerto Rico (PR)|Timor-Leste (TL)|Turks and Caicos Islands (TC)|U.S. Virgin Islands (VI)|United States Minor Outlying Islands (UM)

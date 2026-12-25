@@ -1,0 +1,1042 @@
+[
+ {
+  "calendar_code": "AU",
+  "country_code": "AU",
+  "region_code": "",
+  "calendar_name": "Australia",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "AU-NSW",
+  "subdivision_count": 8
+ },
+ {
+  "calendar_code": "AU-ACT",
+  "country_code": "AU",
+  "region_code": "AU-ACT",
+  "calendar_name": "AU-ACT",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-NSW",
+  "country_code": "AU",
+  "region_code": "AU-NSW",
+  "calendar_name": "AU-NSW",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-NT",
+  "country_code": "AU",
+  "region_code": "AU-NT",
+  "calendar_name": "AU-NT",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-QLD",
+  "country_code": "AU",
+  "region_code": "AU-QLD",
+  "calendar_name": "AU-QLD",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-SA",
+  "country_code": "AU",
+  "region_code": "AU-SA",
+  "calendar_name": "AU-SA",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-TAS",
+  "country_code": "AU",
+  "region_code": "AU-TAS",
+  "calendar_name": "AU-TAS",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-VIC",
+  "country_code": "AU",
+  "region_code": "AU-VIC",
+  "calendar_name": "AU-VIC",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "AU-WA",
+  "country_code": "AU",
+  "region_code": "AU-WA",
+  "calendar_name": "AU-WA",
+  "timezone": "Australia/Sydney",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA",
+  "country_code": "CA",
+  "region_code": "",
+  "calendar_name": "Canada",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "CA-ON",
+  "subdivision_count": 13
+ },
+ {
+  "calendar_code": "CA-AB",
+  "country_code": "CA",
+  "region_code": "CA-AB",
+  "calendar_name": "CA-AB",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-BC",
+  "country_code": "CA",
+  "region_code": "CA-BC",
+  "calendar_name": "CA-BC",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-MB",
+  "country_code": "CA",
+  "region_code": "CA-MB",
+  "calendar_name": "CA-MB",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-NB",
+  "country_code": "CA",
+  "region_code": "CA-NB",
+  "calendar_name": "CA-NB",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-NL",
+  "country_code": "CA",
+  "region_code": "CA-NL",
+  "calendar_name": "CA-NL",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-NS",
+  "country_code": "CA",
+  "region_code": "CA-NS",
+  "calendar_name": "CA-NS",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-NT",
+  "country_code": "CA",
+  "region_code": "CA-NT",
+  "calendar_name": "CA-NT",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-NU",
+  "country_code": "CA",
+  "region_code": "CA-NU",
+  "calendar_name": "CA-NU",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-ON",
+  "country_code": "CA",
+  "region_code": "CA-ON",
+  "calendar_name": "CA-ON",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-PE",
+  "country_code": "CA",
+  "region_code": "CA-PE",
+  "calendar_name": "CA-PE",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-QC",
+  "country_code": "CA",
+  "region_code": "CA-QC",
+  "calendar_name": "CA-QC",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-SK",
+  "country_code": "CA",
+  "region_code": "CA-SK",
+  "calendar_name": "CA-SK",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "CA-YT",
+  "country_code": "CA",
+  "region_code": "CA-YT",
+  "calendar_name": "CA-YT",
+  "timezone": "America/Toronto",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE",
+  "country_code": "DE",
+  "region_code": "",
+  "calendar_name": "Germany",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 16
+ },
+ {
+  "calendar_code": "DE-BB",
+  "country_code": "DE",
+  "region_code": "DE-BB",
+  "calendar_name": "DE-BB",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-BE",
+  "country_code": "DE",
+  "region_code": "DE-BE",
+  "calendar_name": "DE-BE",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-BW",
+  "country_code": "DE",
+  "region_code": "DE-BW",
+  "calendar_name": "DE-BW",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-BY",
+  "country_code": "DE",
+  "region_code": "DE-BY",
+  "calendar_name": "DE-BY",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-HB",
+  "country_code": "DE",
+  "region_code": "DE-HB",
+  "calendar_name": "DE-HB",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-HE",
+  "country_code": "DE",
+  "region_code": "DE-HE",
+  "calendar_name": "DE-HE",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-HH",
+  "country_code": "DE",
+  "region_code": "DE-HH",
+  "calendar_name": "DE-HH",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-MV",
+  "country_code": "DE",
+  "region_code": "DE-MV",
+  "calendar_name": "DE-MV",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-NI",
+  "country_code": "DE",
+  "region_code": "DE-NI",
+  "calendar_name": "DE-NI",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-NW",
+  "country_code": "DE",
+  "region_code": "DE-NW",
+  "calendar_name": "DE-NW",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-RP",
+  "country_code": "DE",
+  "region_code": "DE-RP",
+  "calendar_name": "DE-RP",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-SH",
+  "country_code": "DE",
+  "region_code": "DE-SH",
+  "calendar_name": "DE-SH",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-SL",
+  "country_code": "DE",
+  "region_code": "DE-SL",
+  "calendar_name": "DE-SL",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-SN",
+  "country_code": "DE",
+  "region_code": "DE-SN",
+  "calendar_name": "DE-SN",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-ST",
+  "country_code": "DE",
+  "region_code": "DE-ST",
+  "calendar_name": "DE-ST",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "DE-TH",
+  "country_code": "DE",
+  "region_code": "DE-TH",
+  "calendar_name": "DE-TH",
+  "timezone": "Europe/Berlin",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "FR",
+  "country_code": "FR",
+  "region_code": "",
+  "calendar_name": "France",
+  "timezone": "Europe/Paris",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 2
+ },
+ {
+  "calendar_code": "FR-57",
+  "country_code": "FR",
+  "region_code": "FR-57",
+  "calendar_name": "FR-57",
+  "timezone": "Europe/Paris",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "FR-6AE",
+  "country_code": "FR",
+  "region_code": "FR-6AE",
+  "calendar_name": "FR-6AE",
+  "timezone": "Europe/Paris",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "GB",
+  "country_code": "GB",
+  "region_code": "",
+  "calendar_name": "United Kingdom",
+  "timezone": "Europe/London",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "GB-ENG",
+  "subdivision_count": 4
+ },
+ {
+  "calendar_code": "GB-ENG",
+  "country_code": "GB",
+  "region_code": "GB-ENG",
+  "calendar_name": "GB-ENG",
+  "timezone": "Europe/London",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "GB-NIR",
+  "country_code": "GB",
+  "region_code": "GB-NIR",
+  "calendar_name": "GB-NIR",
+  "timezone": "Europe/London",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "GB-SCT",
+  "country_code": "GB",
+  "region_code": "GB-SCT",
+  "calendar_name": "GB-SCT",
+  "timezone": "Europe/London",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "GB-WLS",
+  "country_code": "GB",
+  "region_code": "GB-WLS",
+  "calendar_name": "GB-WLS",
+  "timezone": "Europe/London",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "JP",
+  "country_code": "JP",
+  "region_code": "",
+  "calendar_name": "Japan",
+  "timezone": "Asia/Tokyo",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "KR",
+  "country_code": "KR",
+  "region_code": "",
+  "calendar_name": "South Korea",
+  "timezone": "Asia/Seoul",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "NL",
+  "country_code": "NL",
+  "region_code": "",
+  "calendar_name": "Netherlands",
+  "timezone": "Europe/Amsterdam",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "SG",
+  "country_code": "SG",
+  "region_code": "",
+  "calendar_name": "Singapore",
+  "timezone": "Asia/Singapore",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US",
+  "country_code": "US",
+  "region_code": "",
+  "calendar_name": "United States",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 51
+ },
+ {
+  "calendar_code": "US-AK",
+  "country_code": "US",
+  "region_code": "US-AK",
+  "calendar_name": "US-AK",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-AL",
+  "country_code": "US",
+  "region_code": "US-AL",
+  "calendar_name": "US-AL",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-AR",
+  "country_code": "US",
+  "region_code": "US-AR",
+  "calendar_name": "US-AR",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-AZ",
+  "country_code": "US",
+  "region_code": "US-AZ",
+  "calendar_name": "US-AZ",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-CA",
+  "country_code": "US",
+  "region_code": "US-CA",
+  "calendar_name": "US-CA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-CO",
+  "country_code": "US",
+  "region_code": "US-CO",
+  "calendar_name": "US-CO",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-CT",
+  "country_code": "US",
+  "region_code": "US-CT",
+  "calendar_name": "US-CT",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-DC",
+  "country_code": "US",
+  "region_code": "US-DC",
+  "calendar_name": "US-DC",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-DE",
+  "country_code": "US",
+  "region_code": "US-DE",
+  "calendar_name": "US-DE",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-FL",
+  "country_code": "US",
+  "region_code": "US-FL",
+  "calendar_name": "US-FL",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-GA",
+  "country_code": "US",
+  "region_code": "US-GA",
+  "calendar_name": "US-GA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-HI",
+  "country_code": "US",
+  "region_code": "US-HI",
+  "calendar_name": "US-HI",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-IA",
+  "country_code": "US",
+  "region_code": "US-IA",
+  "calendar_name": "US-IA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-ID",
+  "country_code": "US",
+  "region_code": "US-ID",
+  "calendar_name": "US-ID",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-IL",
+  "country_code": "US",
+  "region_code": "US-IL",
+  "calendar_name": "US-IL",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-IN",
+  "country_code": "US",
+  "region_code": "US-IN",
+  "calendar_name": "US-IN",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-KS",
+  "country_code": "US",
+  "region_code": "US-KS",
+  "calendar_name": "US-KS",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-KY",
+  "country_code": "US",
+  "region_code": "US-KY",
+  "calendar_name": "US-KY",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-LA",
+  "country_code": "US",
+  "region_code": "US-LA",
+  "calendar_name": "US-LA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MA",
+  "country_code": "US",
+  "region_code": "US-MA",
+  "calendar_name": "US-MA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MD",
+  "country_code": "US",
+  "region_code": "US-MD",
+  "calendar_name": "US-MD",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-ME",
+  "country_code": "US",
+  "region_code": "US-ME",
+  "calendar_name": "US-ME",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MI",
+  "country_code": "US",
+  "region_code": "US-MI",
+  "calendar_name": "US-MI",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MN",
+  "country_code": "US",
+  "region_code": "US-MN",
+  "calendar_name": "US-MN",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MO",
+  "country_code": "US",
+  "region_code": "US-MO",
+  "calendar_name": "US-MO",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MS",
+  "country_code": "US",
+  "region_code": "US-MS",
+  "calendar_name": "US-MS",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-MT",
+  "country_code": "US",
+  "region_code": "US-MT",
+  "calendar_name": "US-MT",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NC",
+  "country_code": "US",
+  "region_code": "US-NC",
+  "calendar_name": "US-NC",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-ND",
+  "country_code": "US",
+  "region_code": "US-ND",
+  "calendar_name": "US-ND",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NE",
+  "country_code": "US",
+  "region_code": "US-NE",
+  "calendar_name": "US-NE",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NH",
+  "country_code": "US",
+  "region_code": "US-NH",
+  "calendar_name": "US-NH",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NJ",
+  "country_code": "US",
+  "region_code": "US-NJ",
+  "calendar_name": "US-NJ",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NM",
+  "country_code": "US",
+  "region_code": "US-NM",
+  "calendar_name": "US-NM",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NV",
+  "country_code": "US",
+  "region_code": "US-NV",
+  "calendar_name": "US-NV",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-NY",
+  "country_code": "US",
+  "region_code": "US-NY",
+  "calendar_name": "US-NY",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-OH",
+  "country_code": "US",
+  "region_code": "US-OH",
+  "calendar_name": "US-OH",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-OK",
+  "country_code": "US",
+  "region_code": "US-OK",
+  "calendar_name": "US-OK",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-OR",
+  "country_code": "US",
+  "region_code": "US-OR",
+  "calendar_name": "US-OR",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-PA",
+  "country_code": "US",
+  "region_code": "US-PA",
+  "calendar_name": "US-PA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-RI",
+  "country_code": "US",
+  "region_code": "US-RI",
+  "calendar_name": "US-RI",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-SC",
+  "country_code": "US",
+  "region_code": "US-SC",
+  "calendar_name": "US-SC",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-SD",
+  "country_code": "US",
+  "region_code": "US-SD",
+  "calendar_name": "US-SD",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-TN",
+  "country_code": "US",
+  "region_code": "US-TN",
+  "calendar_name": "US-TN",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-TX",
+  "country_code": "US",
+  "region_code": "US-TX",
+  "calendar_name": "US-TX",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-UT",
+  "country_code": "US",
+  "region_code": "US-UT",
+  "calendar_name": "US-UT",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-VA",
+  "country_code": "US",
+  "region_code": "US-VA",
+  "calendar_name": "US-VA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-VT",
+  "country_code": "US",
+  "region_code": "US-VT",
+  "calendar_name": "US-VT",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-WA",
+  "country_code": "US",
+  "region_code": "US-WA",
+  "calendar_name": "US-WA",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-WI",
+  "country_code": "US",
+  "region_code": "US-WI",
+  "calendar_name": "US-WI",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-WV",
+  "country_code": "US",
+  "region_code": "US-WV",
+  "calendar_name": "US-WV",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ },
+ {
+  "calendar_code": "US-WY",
+  "country_code": "US",
+  "region_code": "US-WY",
+  "calendar_name": "US-WY",
+  "timezone": "America/New_York",
+  "weekend_days": "Saturday|Sunday",
+  "default_region": "",
+  "subdivision_count": 0
+ }
+]

@@ -1,0 +1,380 @@
+[
+ {
+  "bank_code": "001",
+  "name_ko": "한국은행",
+  "name_en": "Bank of Korea",
+  "institution_type": "central_bank",
+  "swift_bic": "BOKRKRSE"
+ },
+ {
+  "bank_code": "002",
+  "name_ko": "산업은행",
+  "name_en": "Korea Development Bank",
+  "institution_type": "bank",
+  "swift_bic": "KODBKRSE"
+ },
+ {
+  "bank_code": "003",
+  "name_ko": "IBK기업은행",
+  "name_en": "Industrial Bank of Korea",
+  "institution_type": "bank",
+  "swift_bic": "IBKOKRSE"
+ },
+ {
+  "bank_code": "004",
+  "name_ko": "KB국민은행",
+  "name_en": "KB Kookmin Bank",
+  "institution_type": "bank",
+  "swift_bic": "CZNBKRSE"
+ },
+ {
+  "bank_code": "007",
+  "name_ko": "수협은행",
+  "name_en": "Suhyup Bank",
+  "institution_type": "bank",
+  "swift_bic": "NFFCKRSE"
+ },
+ {
+  "bank_code": "008",
+  "name_ko": "수출입은행",
+  "name_en": "Export-Import Bank of Korea",
+  "institution_type": "bank",
+  "swift_bic": "EXIKKRSE"
+ },
+ {
+  "bank_code": "011",
+  "name_ko": "NH농협은행",
+  "name_en": "NH Nonghyup Bank",
+  "institution_type": "bank",
+  "swift_bic": "NACFKRSE"
+ },
+ {
+  "bank_code": "012",
+  "name_ko": "지역농축협",
+  "name_en": "National Agricultural Cooperative Federation (local cooperatives)",
+  "institution_type": "cooperative",
+  "swift_bic": "NACFKRSE"
+ },
+ {
+  "bank_code": "020",
+  "name_ko": "우리은행",
+  "name_en": "Woori Bank",
+  "institution_type": "bank",
+  "swift_bic": "HVBKKRSE"
+ },
+ {
+  "bank_code": "023",
+  "name_ko": "SC제일은행",
+  "name_en": "Standard Chartered Bank Korea",
+  "institution_type": "bank",
+  "swift_bic": "SCBLKRSE"
+ },
+ {
+  "bank_code": "027",
+  "name_ko": "한국씨티은행",
+  "name_en": "Citibank Korea",
+  "institution_type": "bank",
+  "swift_bic": "CITIKRSX"
+ },
+ {
+  "bank_code": "031",
+  "name_ko": "iM뱅크",
+  "name_en": "iM Bank (Daegu Bank)",
+  "institution_type": "bank",
+  "swift_bic": "DAEBKR22"
+ },
+ {
+  "bank_code": "032",
+  "name_ko": "부산은행",
+  "name_en": "Busan Bank",
+  "institution_type": "bank",
+  "swift_bic": "PUSBKR2P"
+ },
+ {
+  "bank_code": "034",
+  "name_ko": "광주은행",
+  "name_en": "Kwangju Bank",
+  "institution_type": "bank",
+  "swift_bic": "KWABKRSE"
+ },
+ {
+  "bank_code": "035",
+  "name_ko": "제주은행",
+  "name_en": "Jeju Bank",
+  "institution_type": "bank",
+  "swift_bic": "JJBKKR22"
+ },
+ {
+  "bank_code": "037",
+  "name_ko": "전북은행",
+  "name_en": "Jeonbuk Bank",
+  "institution_type": "bank",
+  "swift_bic": "JEONKRSE"
+ },
+ {
+  "bank_code": "039",
+  "name_ko": "경남은행",
+  "name_en": "Kyongnam Bank",
+  "institution_type": "bank",
+  "swift_bic": "KYNAKR22"
+ },
+ {
+  "bank_code": "045",
+  "name_ko": "새마을금고",
+  "name_en": "Korean Federation of Community Credit Cooperatives (Saemaul Geumgo)",
+  "institution_type": "cooperative",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "048",
+  "name_ko": "신협",
+  "name_en": "National Credit Union Federation of Korea",
+  "institution_type": "cooperative",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "050",
+  "name_ko": "저축은행",
+  "name_en": "Mutual Savings Bank",
+  "institution_type": "savings_bank",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "054",
+  "name_ko": "HSBC은행",
+  "name_en": "HSBC Korea",
+  "institution_type": "foreign_bank",
+  "swift_bic": "HSBCKRSE"
+ },
+ {
+  "bank_code": "055",
+  "name_ko": "도이치은행",
+  "name_en": "Deutsche Bank Korea",
+  "institution_type": "foreign_bank",
+  "swift_bic": "DEUTKRSE"
+ },
+ {
+  "bank_code": "057",
+  "name_ko": "제이피모간체이스은행",
+  "name_en": "JPMorgan Chase Bank Korea",
+  "institution_type": "foreign_bank",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "060",
+  "name_ko": "BOA은행",
+  "name_en": "Bank of America Korea",
+  "institution_type": "foreign_bank",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "061",
+  "name_ko": "비엔피파리바은행",
+  "name_en": "BNP Paribas Korea",
+  "institution_type": "foreign_bank",
+  "swift_bic": "BNPAKRS2"
+ },
+ {
+  "bank_code": "062",
+  "name_ko": "중국공상은행",
+  "name_en": "ICBC Korea",
+  "institution_type": "foreign_bank",
+  "swift_bic": "ICBKKRSE"
+ },
+ {
+  "bank_code": "064",
+  "name_ko": "산림조합",
+  "name_en": "National Forestry Cooperative Federation",
+  "institution_type": "cooperative",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "071",
+  "name_ko": "우체국",
+  "name_en": "Korea Post",
+  "institution_type": "post",
+  "swift_bic": "KOPOKRS1"
+ },
+ {
+  "bank_code": "081",
+  "name_ko": "하나은행",
+  "name_en": "Hana Bank",
+  "institution_type": "bank",
+  "swift_bic": "KOEXKRSE"
+ },
+ {
+  "bank_code": "088",
+  "name_ko": "신한은행",
+  "name_en": "Shinhan Bank",
+  "institution_type": "bank",
+  "swift_bic": "SHBKKRSE"
+ },
+ {
+  "bank_code": "089",
+  "name_ko": "케이뱅크",
+  "name_en": "K Bank",
+  "institution_type": "internet_bank",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "090",
+  "name_ko": "카카오뱅크",
+  "name_en": "KakaoBank",
+  "institution_type": "internet_bank",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "092",
+  "name_ko": "토스뱅크",
+  "name_en": "Toss Bank",
+  "institution_type": "internet_bank",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "209",
+  "name_ko": "유안타증권",
+  "name_en": "Yuanta Securities Korea",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "218",
+  "name_ko": "KB증권",
+  "name_en": "KB Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "238",
+  "name_ko": "미래에셋증권",
+  "name_en": "Mirae Asset Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "240",
+  "name_ko": "삼성증권",
+  "name_en": "Samsung Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "243",
+  "name_ko": "한국투자증권",
+  "name_en": "Korea Investment & Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "247",
+  "name_ko": "NH투자증권",
+  "name_en": "NH Investment & Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "261",
+  "name_ko": "교보증권",
+  "name_en": "Kyobo Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "262",
+  "name_ko": "하이투자증권",
+  "name_en": "Hi Investment & Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "263",
+  "name_ko": "현대차증권",
+  "name_en": "Hyundai Motor Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "264",
+  "name_ko": "키움증권",
+  "name_en": "Kiwoom Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "266",
+  "name_ko": "SK증권",
+  "name_en": "SK Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "267",
+  "name_ko": "대신증권",
+  "name_en": "Daishin Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "269",
+  "name_ko": "한화투자증권",
+  "name_en": "Hanwha Investment & Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "270",
+  "name_ko": "하나증권",
+  "name_en": "Hana Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "271",
+  "name_ko": "토스증권",
+  "name_en": "Toss Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "278",
+  "name_ko": "신한투자증권",
+  "name_en": "Shinhan Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "279",
+  "name_ko": "DB증권",
+  "name_en": "DB Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "280",
+  "name_ko": "유진투자증권",
+  "name_en": "Eugene Investment & Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "287",
+  "name_ko": "메리츠증권",
+  "name_en": "Meritz Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "288",
+  "name_ko": "카카오페이증권",
+  "name_en": "Kakao Pay Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ },
+ {
+  "bank_code": "291",
+  "name_ko": "신영증권",
+  "name_en": "Shinyoung Securities",
+  "institution_type": "securities",
+  "swift_bic": ""
+ }
+]

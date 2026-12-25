@@ -1,0 +1,14 @@
+﻿province_code,province_name,federal_gst_hst_rate,provincial_rate,provincial_tax_name,tax_type,combined_rate,rates_as_of
+AB,Alberta,5,0,,GST,5,2025-04-01
+BC,British Columbia,5,7,PST,GST+PST,12,2025-04-01
+MB,Manitoba,5,7,RST,GST+RST,12,2025-04-01
+NB,New Brunswick,15,0,,HST,15,2025-04-01
+NL,Newfoundland and Labrador,15,0,,HST,15,2025-04-01
+NS,Nova Scotia,14,0,,HST,14,2025-04-01
+NT,Northwest Territories,5,0,,GST,5,2025-04-01
+NU,Nunavut,5,0,,GST,5,2025-04-01
+ON,Ontario,13,0,,HST,13,2025-04-01
+PE,Prince Edward Island,15,0,,HST,15,2025-04-01
+QC,Quebec,5,9.975,QST,GST+QST,14.975,2025-04-01
+SK,Saskatchewan,5,6,PST,GST+PST,11,2025-04-01
+YT,Yukon,5,0,,GST,5,2025-04-01

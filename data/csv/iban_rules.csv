@@ -1,0 +1,5 @@
+﻿country_code,country_name,iban_length,bban_pattern,bank_code_slice,branch_code_slice,account_number_slice,sepa_member,sepa_territory,euro_area,sepa_instant_mandatory
+DE,Germany,22,^\d{18}$,0-8,,8-18,1,0,1,1
+FR,France,27,^\d{10}[A-Z0-9]{11}\d{2}$,0-5,5-10,10-21,1,0,1,1
+GB,United Kingdom,22,^[A-Z]{4}\d{14}$,0-4,4-10,10-18,1,0,0,0
+NL,Netherlands,18,^[A-Z]{4}\d{10}$,0-4,,4-14,1,0,1,1

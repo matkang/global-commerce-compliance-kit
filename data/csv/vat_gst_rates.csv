@@ -1,0 +1,11 @@
+﻿country_code,country_name,region,eu_member,currency,tax_regime,standard_rate,reduced_rates,super_reduced_rate,parking_rate,rate_standard,rate_digital,rate_saas,rate_books,rate_food,rate_reduced,vies_code,notes
+AU,Australia,Oceania,0,AUD,GST,10,0,,,10,10,10,10,0,10,AU,"Foreign suppliers of digital products and low-value goods to Australian consumers register for GST (A$75,000 threshold). Basic food is GST-free."
+CA,Canada,Americas,0,CAD,GST/HST,5,0,,,5,5,5,5,0,5,CA,"Federal GST 5%; HST in participating provinces; PST/RST/QST added in BC, MB, SK and QC. Pass state=<province code> for the combined rate. Basic groceries and printed books are zero-rated federally."
+DE,Germany,Europe,1,EUR,VAT,19,7,,,19,19,19,7,7,7,DE,"7% reduced rate applies to books, e-books, newspapers and food; restaurant food 7% from 1 January 2026."
+FR,France,Europe,1,EUR,VAT,20,5.5|10,2.1,,20,20,20,5.5,5.5,5.5,FR,Overseas departments have special rates; French Guiana and Mayotte are outside the VAT area.
+GB,United Kingdom,Europe,0,GBP,VAT,20,5|0,,,20,20,20,0,0,5,GB,Non-established sellers of digital services to UK consumers must register from the first sale. Northern Ireland (XI) follows EU VAT rules for goods.
+JP,Japan,Asia,0,JPY,Consumption Tax,10,8,,,10,10,10,10,8,8,JP,8% reduced rate for food (excluding dining out) and subscription newspapers. Foreign B2B digital services are reverse charged (specified taxable purchases).
+KR,South Korea,Asia,0,KRW,VAT,10,0,,,10,10,10,0,0,10,KR,Foreign suppliers of electronic services to Korean consumers register under the simplified VAT scheme. Books are zero-rated.
+NL,Netherlands,Europe,1,EUR,VAT,21,9,,,21,21,21,9,9,9,NL,
+SG,Singapore,Asia,0,SGD,GST,9,0,,,9,9,9,9,9,9,SG,Overseas Vendor Registration regime for remote services and low-value goods.
+US,United States,Americas,0,USD,Sales Tax,0,,,,0,0,0,0,0,0,US,No federal VAT. State and local sales tax applies; pass state=<2-letter code>. See us_states.

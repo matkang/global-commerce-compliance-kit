@@ -1,0 +1,55 @@
+﻿bank_code,name_ko,name_en,institution_type,swift_bic
+001,한국은행,Bank of Korea,central_bank,BOKRKRSE
+002,산업은행,Korea Development Bank,bank,KODBKRSE
+003,IBK기업은행,Industrial Bank of Korea,bank,IBKOKRSE
+004,KB국민은행,KB Kookmin Bank,bank,CZNBKRSE
+007,수협은행,Suhyup Bank,bank,NFFCKRSE
+008,수출입은행,Export-Import Bank of Korea,bank,EXIKKRSE
+011,NH농협은행,NH Nonghyup Bank,bank,NACFKRSE
+012,지역농축협,National Agricultural Cooperative Federation (local cooperatives),cooperative,NACFKRSE
+020,우리은행,Woori Bank,bank,HVBKKRSE
+023,SC제일은행,Standard Chartered Bank Korea,bank,SCBLKRSE
+027,한국씨티은행,Citibank Korea,bank,CITIKRSX
+031,iM뱅크,iM Bank (Daegu Bank),bank,DAEBKR22
+032,부산은행,Busan Bank,bank,PUSBKR2P
+034,광주은행,Kwangju Bank,bank,KWABKRSE
+035,제주은행,Jeju Bank,bank,JJBKKR22
+037,전북은행,Jeonbuk Bank,bank,JEONKRSE
+039,경남은행,Kyongnam Bank,bank,KYNAKR22
+045,새마을금고,Korean Federation of Community Credit Cooperatives (Saemaul Geumgo),cooperative,
+048,신협,National Credit Union Federation of Korea,cooperative,
+050,저축은행,Mutual Savings Bank,savings_bank,
+054,HSBC은행,HSBC Korea,foreign_bank,HSBCKRSE
+055,도이치은행,Deutsche Bank Korea,foreign_bank,DEUTKRSE
+057,제이피모간체이스은행,JPMorgan Chase Bank Korea,foreign_bank,
+060,BOA은행,Bank of America Korea,foreign_bank,
+061,비엔피파리바은행,BNP Paribas Korea,foreign_bank,BNPAKRS2
+062,중국공상은행,ICBC Korea,foreign_bank,ICBKKRSE
+064,산림조합,National Forestry Cooperative Federation,cooperative,
+071,우체국,Korea Post,post,KOPOKRS1
+081,하나은행,Hana Bank,bank,KOEXKRSE
+088,신한은행,Shinhan Bank,bank,SHBKKRSE
+089,케이뱅크,K Bank,internet_bank,
+090,카카오뱅크,KakaoBank,internet_bank,
+092,토스뱅크,Toss Bank,internet_bank,
+209,유안타증권,Yuanta Securities Korea,securities,
+218,KB증권,KB Securities,securities,
+238,미래에셋증권,Mirae Asset Securities,securities,
+240,삼성증권,Samsung Securities,securities,
+243,한국투자증권,Korea Investment & Securities,securities,
+247,NH투자증권,NH Investment & Securities,securities,
+261,교보증권,Kyobo Securities,securities,
+262,하이투자증권,Hi Investment & Securities,securities,
+263,현대차증권,Hyundai Motor Securities,securities,
+264,키움증권,Kiwoom Securities,securities,
+266,SK증권,SK Securities,securities,
+267,대신증권,Daishin Securities,securities,
+269,한화투자증권,Hanwha Investment & Securities,securities,
+270,하나증권,Hana Securities,securities,
+271,토스증권,Toss Securities,securities,
+278,신한투자증권,Shinhan Securities,securities,
+279,DB증권,DB Securities,securities,
+280,유진투자증권,Eugene Investment & Securities,securities,
+287,메리츠증권,Meritz Securities,securities,
+288,카카오페이증권,Kakao Pay Securities,securities,
+291,신영증권,Shinyoung Securities,securities,

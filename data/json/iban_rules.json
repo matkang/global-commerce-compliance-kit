@@ -1,0 +1,54 @@
+[
+ {
+  "country_code": "DE",
+  "country_name": "Germany",
+  "iban_length": 22,
+  "bban_pattern": "^\\d{18}$",
+  "bank_code_slice": "0-8",
+  "branch_code_slice": "",
+  "account_number_slice": "8-18",
+  "sepa_member": 1,
+  "sepa_territory": 0,
+  "euro_area": 1,
+  "sepa_instant_mandatory": 1
+ },
+ {
+  "country_code": "FR",
+  "country_name": "France",
+  "iban_length": 27,
+  "bban_pattern": "^\\d{10}[A-Z0-9]{11}\\d{2}$",
+  "bank_code_slice": "0-5",
+  "branch_code_slice": "5-10",
+  "account_number_slice": "10-21",
+  "sepa_member": 1,
+  "sepa_territory": 0,
+  "euro_area": 1,
+  "sepa_instant_mandatory": 1
+ },
+ {
+  "country_code": "GB",
+  "country_name": "United Kingdom",
+  "iban_length": 22,
+  "bban_pattern": "^[A-Z]{4}\\d{14}$",
+  "bank_code_slice": "0-4",
+  "branch_code_slice": "4-10",
+  "account_number_slice": "10-18",
+  "sepa_member": 1,
+  "sepa_territory": 0,
+  "euro_area": 0,
+  "sepa_instant_mandatory": 0
+ },
+ {
+  "country_code": "NL",
+  "country_name": "Netherlands",
+  "iban_length": 18,
+  "bban_pattern": "^[A-Z]{4}\\d{10}$",
+  "bank_code_slice": "0-4",
+  "branch_code_slice": "",
+  "account_number_slice": "4-14",
+  "sepa_member": 1,
+  "sepa_territory": 0,
+  "euro_area": 1,
+  "sepa_instant_mandatory": 1
+ }
+]
